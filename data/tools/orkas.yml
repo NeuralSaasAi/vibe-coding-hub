@@ -1,0 +1,7 @@
+name: Orkas
+url: https://orkas.ai/
+category: ai-app-builders
+description: Builds interactive tools such as calculators, forms and dashboards from a prompt in an open-source desktop workspace. Compatible apps can be published on eligible paid plans.
+free_tier: true
+open_source: true
+repo: Orkas-AI/Orkas
