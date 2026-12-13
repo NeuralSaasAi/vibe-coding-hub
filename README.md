@@ -15,7 +15,7 @@
 <!-- BEGIN:badges -->
 
 <p align="center">
-  <img src="https://img.shields.io/badge/tools-69-7c5cff" alt="69 tools">
+  <img src="https://img.shields.io/badge/tools-70-7c5cff" alt="70 tools">
   <img src="https://img.shields.io/badge/free%20tiers-18-16a34a" alt="18 free tiers">
   <img src="https://img.shields.io/badge/prices%20verified-2026--11-0ea5c6" alt="Prices verified 2026-11">
   <a href="https://vibe-coding.neuralsaasai.com/"><img src="https://img.shields.io/badge/website-live-7c5cff" alt="Website"></a>
@@ -115,7 +115,7 @@ Every tool in the list, by category. Click a logo to visit the tool, or a catego
 <table>
   <tr>
     <td><a href="#ai-app-builders"><b>🏗️ AI app builders</b></a></td>
-    <td><a href="https://base44.com"><img src="assets/logos/base44.svg" width="40" height="40" alt="Base44" title="Base44"></a> <a href="https://bolt.new"><img src="assets/logos/bolt.svg" width="40" height="40" alt="Bolt" title="Bolt"></a> <a href="https://emergent.sh"><img src="assets/logos/emergent.svg" width="40" height="40" alt="Emergent" title="Emergent"></a> <a href="https://lovable.dev"><img src="assets/logos/lovable.svg" width="40" height="40" alt="Lovable" title="Lovable"></a> <a href="https://replit.com"><img src="assets/logos/replit.svg" width="40" height="40" alt="Replit" title="Replit"></a> <a href="https://www.rocket.new"><img src="assets/logos/rocket.svg" width="40" height="40" alt="Rocket" title="Rocket"></a> <a href="https://same.new"><img src="assets/logos/same.svg" width="40" height="40" alt="Same" title="Same"></a> <a href="https://www.tempo.new"><img src="assets/logos/tempo.svg" width="40" height="40" alt="Tempo" title="Tempo"></a> <a href="https://v0.app"><img src="assets/logos/v0.svg" width="40" height="40" alt="v0" title="v0"></a></td>
+    <td><a href="https://base44.com"><img src="assets/logos/base44.svg" width="40" height="40" alt="Base44" title="Base44"></a> <a href="https://bolt.new"><img src="assets/logos/bolt.svg" width="40" height="40" alt="Bolt" title="Bolt"></a> <a href="https://emergent.sh"><img src="assets/logos/emergent.svg" width="40" height="40" alt="Emergent" title="Emergent"></a> <a href="https://lovable.dev"><img src="assets/logos/lovable.svg" width="40" height="40" alt="Lovable" title="Lovable"></a> <a href="https://orkas.ai/"><img src="assets/logos/orkas.svg" width="40" height="40" alt="Orkas" title="Orkas"></a> <a href="https://replit.com"><img src="assets/logos/replit.svg" width="40" height="40" alt="Replit" title="Replit"></a> <a href="https://www.rocket.new"><img src="assets/logos/rocket.svg" width="40" height="40" alt="Rocket" title="Rocket"></a> <a href="https://same.new"><img src="assets/logos/same.svg" width="40" height="40" alt="Same" title="Same"></a> <a href="https://www.tempo.new"><img src="assets/logos/tempo.svg" width="40" height="40" alt="Tempo" title="Tempo"></a> <a href="https://v0.app"><img src="assets/logos/v0.svg" width="40" height="40" alt="v0" title="v0"></a></td>
   </tr>
   <tr>
     <td><a href="#ai-ides-and-editor-extensions"><b>🧑‍💻 AI IDEs and editor extensions</b></a></td>
@@ -155,7 +155,7 @@ Every tool in the list, by category. Click a logo to visit the tool, or a catego
 
 <table>
   <tr>
-    <td width="33%" align="center"><a href="https://vibe-coding.neuralsaasai.com/tools/?category=ai-app-builders"><img src="assets/cards/ai-app-builders.svg" width="100%" alt="AI app builders: 9 tools. Non-developers who want a working app fast."></a></td>
+    <td width="33%" align="center"><a href="https://vibe-coding.neuralsaasai.com/tools/?category=ai-app-builders"><img src="assets/cards/ai-app-builders.svg" width="100%" alt="AI app builders: 10 tools. Non-developers who want a working app fast."></a></td>
     <td width="33%" align="center"><a href="https://vibe-coding.neuralsaasai.com/tools/?category=ai-ides"><img src="assets/cards/ai-ides.svg" width="100%" alt="AI IDEs and editor extensions: 9 tools. Owning the code once you outgrow a builder."></a></td>
     <td width="33%" align="center"><a href="https://vibe-coding.neuralsaasai.com/tools/?category=cli-agents"><img src="assets/cards/cli-agents.svg" width="100%" alt="CLI coding agents: 9 tools. Developers working in large codebases."></a></td>
   </tr>
@@ -221,10 +221,11 @@ Describe the app in plain language and get a working web app, usually with hosti
 - [Replit](https://replit.com) - Browser workspace with an Agent that builds, hosts and deploys apps, databases included. `Free tier`
 
 <details>
-<summary>6 more ai app builders</summary>
+<summary>7 more ai app builders</summary>
 
 - [Base44](https://base44.com) - Chat-to-app builder with a built-in database, login and hosting. Suits internal tools and simple SaaS. `Free tier`
 - [Emergent](https://emergent.sh) - Agent-based builder for full-stack web and mobile apps from a prompt.
+- [Orkas](https://orkas.ai/) - Builds interactive tools such as calculators, forms and dashboards from a prompt in an open-source desktop workspace. Compatible apps can be published on eligible paid plans. `Free tier` `Open source`
 - [Rocket](https://www.rocket.new) - Prompt-to-app builder for web and mobile apps.
 - [Same](https://same.new) - Rebuilds and edits web interfaces from a prompt or an existing site.
 - [Tempo](https://www.tempo.new) - Visual editor plus AI for React apps, aimed at designers and product people.
